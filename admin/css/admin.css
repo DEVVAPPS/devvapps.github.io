@@ -1,4 +1,4 @@
-.masuk{max-width:420px;margin:0 auto;padding:6vh 16px}.masuk .kartu{padding:28px}.masuk h1{text-align:center;margin-bottom:4px}.masuk .sub-judul{text-align:center;color:var(--redup);margin:0 0 20px}.masuk .logo-bulat{display:block;width:150px;height:150px;border-radius:50%;margin:0 auto 16px}.masuk button.u{width:100%}.masuk button{margin-bottom:6px}
+.masuk{max-width:420px;margin:0 auto;padding:6vh 16px}.masuk .kartu{padding:28px}.masuk h1{text-align:center;margin-bottom:4px}.masuk .sub-judul{text-align:center;color:var(--redup);margin:0 0 20px}.masuk .logo-bulat{display:block;width:100%;max-width:260px;height:auto;margin:8px auto 20px}.masuk button.u{width:100%}.masuk button{margin-bottom:6px}
 .layar-masuk{min-height:100vh;background:radial-gradient(900px 500px at 10% -10%,#dbeafe,transparent),radial-gradient(700px 400px at 100% 110%,#ffedd5,transparent),var(--latar)}
 .tata{display:flex;min-height:100vh}
 nav{width:248px;flex:none;background:var(--muka);border-right:1px solid var(--garis);position:sticky;top:0;height:100vh;overflow-y:auto;padding:0 12px 16px;z-index:25}
